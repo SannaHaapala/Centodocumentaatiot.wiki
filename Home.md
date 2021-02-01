@@ -15,9 +15,8 @@ Asennusmedia |  I:lnx\centOS\CentOS-8.3.2011-x86_64-dvd1.iso  (I:-asema  '\\10.3
 
 # Centos-käyttöjärjestelmä
 Virtuaalikoneeseen asennettiin CentOS 8 seuraavin asetuksin:
-| Asetus | Arvo
+| Asetus | Arvo |
 |---|---|
-
 Maa-asetus | Suomi
 Näppäimistö | Suomalainen
 Pääkäyttötunnus | Root, salasana Qwerty
