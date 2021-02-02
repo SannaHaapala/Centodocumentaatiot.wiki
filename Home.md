@@ -30,3 +30,12 @@ Muut esetukset käyttöjärjestelmän oletuksin.
 Laiteohjaiet asennettiin virtuaalikoneeseen Open VMTools:n avulla Asennusohjeet löytyvät (VMwaren ohjesivustosta] (https:\\docs.wma/en/VMware-Tools/11.2.0/com.vmwar.vsphere.vmwaretools.doc/GUID-C48E1F14-24OD-240D-4DD1-8D4C-25B6EBE4BBOF.html).
 
 Open VM Tools asennetaan graafisella käyttöliittymällä varustettuun koneeseen seuraavasti:
+
+### Libre office
+Koneeseen Asenettiin Libre Office -paketista seuravat ohjelmat:
+1. Write-tekstinkäsittely
+2. Calc-taulokonlaskenta
+3. Impress-esitysgrafiikka
+
+### Verkkoasetukset
+Koneessa on yksi Ehernet-verkko kortti VMwaren NAT-vekkokortti kytkettynä
