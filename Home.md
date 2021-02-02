@@ -26,6 +26,9 @@ Ensimmäinen käyttäjä | shaapala. salasana Qwerty
 
 Muut esetukset käyttöjärjestelmän oletuksin.
 
+## Kielen muunnos
+Käyttöjärjestelmä 
+
 ## Virtuaaliset laiteohjaimet
 Laiteohjaiet asennettiin virtuaalikoneeseen Open VMTools:n avulla Asennusohjeet löytyvät (VMwaren ohjesivustosta] (https:\\docs.wma/en/VMware-Tools/11.2.0/com.vmwar.vsphere.vmwaretools.doc/GUID-C48E1F14-24OD-240D-4DD1-8D4C-25B6EBE4BBOF.html).
 
