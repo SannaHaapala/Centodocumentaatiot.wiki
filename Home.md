@@ -38,4 +38,7 @@ Koneeseen Asenettiin Libre Office -paketista seuravat ohjelmat:
 3. Impress-esitysgrafiikka
 
 ### Verkkoasetukset
-Koneessa on yksi Ehernet-verkko kortti VMwaren NAT-vekkokortti kytkettynä
+Koneessa on yksi Ehernet-verkko kortti VMwaren NAT-vekkokortti kytkettynä.
+
+
+
